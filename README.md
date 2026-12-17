@@ -62,7 +62,7 @@ More detail: [how it works](docs/how-it-works.md) and [what the evidence shows](
 
 Operations and platform teams in regulated organisations in Germany, Austria and Switzerland that want to use AI agents for change work without giving up their change process: KRITIS operators, financial institutions under DORA, and organisations preparing for NIS2.
 
-Artalex is built for agents that speak the Model Context Protocol (MCP), such as Claude Code, and for cloud agent platforms that call a remote MCP server. Approvals happen in its own console. A ServiceNow connection exists and is tested against ServiceNow's interfaces, but not yet against a live customer instance.
+Artalex is built for agents that speak the Model Context Protocol (MCP), such as Claude Code, and for cloud agent platforms that call a remote MCP server. Approvals happen in its own console. A ServiceNow connection is tested against contract fixtures and a standalone lab emulator, not yet against a live ServiceNow instance.
 
 ## Design principles
 

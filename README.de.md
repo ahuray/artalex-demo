@@ -62,7 +62,7 @@ Mehr dazu: [So funktioniert es](docs/how-it-works.md) und [Was die Nachweise zei
 
 Betriebs- und Plattformteams in regulierten Organisationen in Deutschland, Österreich und der Schweiz, die KI-Agenten für Change-Arbeit einsetzen wollen, ohne ihren Change-Prozess aufzugeben: KRITIS-Betreiber, Finanzinstitute unter DORA und Organisationen, die sich auf NIS2 vorbereiten.
 
-Artalex ist für Agenten gebaut, die das Model Context Protocol (MCP) sprechen, etwa Claude Code, und für Cloud-Agentenplattformen, die einen entfernten MCP-Server aufrufen. Freigaben erfolgen in der eigenen Konsole. Eine Anbindung an ServiceNow existiert und ist gegen die Schnittstellen von ServiceNow getestet, aber noch nicht gegen eine echte Kundeninstanz.
+Artalex ist für Agenten gebaut, die das Model Context Protocol (MCP) sprechen, etwa Claude Code, und für Cloud-Agentenplattformen, die einen entfernten MCP-Server aufrufen. Freigaben erfolgen in der eigenen Konsole. Eine Anbindung an ServiceNow ist gegen Vertragsfixtures und einen eigenständigen Labor-Emulator getestet, noch nicht gegen eine echte ServiceNow-Instanz.
 
 ## Gestaltungsprinzipien
 
